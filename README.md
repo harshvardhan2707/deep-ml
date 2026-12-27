@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 2 problems · 0 labs · 1 math · 0 intuition
+**4** solved · 3 problems · 0 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-27 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Derivative of Cross-Entropy Loss w.r.t. Logits](https://www.deep-ml.com/problems/220) | medium | 2026-12-27 | [solution](problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits) |
+| [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-12-27 | [solution](problems/0017-k-means-clustering) |
 
 ## Math
 
